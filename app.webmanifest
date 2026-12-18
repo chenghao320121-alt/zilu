@@ -1,0 +1,16 @@
+{
+  "name": "字律 · 码字工作台",
+  "short_name": "字律",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#efeaff",
+  "theme_color": "#e1d8ff",
+  "icons": [
+    {
+      "src": "./focus.png",
+      "sizes": "1254x1254",
+      "type": "image/png"
+    }
+  ]
+}
