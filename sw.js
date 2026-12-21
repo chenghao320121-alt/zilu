@@ -1,4 +1,4 @@
-const cacheKey='zilu-1c25fe03b022';
+const cacheKey='zilu-b17e23c4bd04';
 const assets=['./','./index.html','./app.js','./style.css','./focus.png','./home.png','./app.webmanifest'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheKey);
